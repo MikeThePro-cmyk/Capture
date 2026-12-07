@@ -1,4 +1,4 @@
-# Capture Learn (v1.1)
+# Capture Learn (v1.1.1)
 
 A single-file chess-learning site: openings, gambits, tactics, endgames, puzzles, a beginner course, a story mode and a game against Cappy, your coach.
 
